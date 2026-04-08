@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Mino Zerus">
+    <meta name="theme-color" content="#0a0a0c">
+    
+    <title>Mino Zerus</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+
+    <div class="app-wrapper">
+        <div class="rainbow-border"></div>
+        <div class="app-content">
+
+            <section id="splash-screen" class="screen active">
+                <div class="splash-logo">
+                    <h1 class="glow-text">Mino Zerus</h1>
+                    <div class="splash-spinner"></div>
+                </div>
+            </section>
+
+            <section id="login-screen" class="screen">
+                <div class="login-container glass">
+                    <div class="login-header">
+                        <h1 class="glow-text">Mino Zerus</h1>
+                        <p>Multicolor Performance Panel</p>
+                    </div>
+                    <div class="login-form">
+                        <div class="input-group">
+                            <input type="text" id="username" placeholder="Username" autocomplete="off">
+                        </div>
+                        <div class="input-group">
+                            <input type="password" id="password" placeholder="Password">
+                            <button type="button" id="toggle-pwd">👁</button>
+                        </div>
+                        <div id="login-error" class="error-msg">Sai thông tin đăng nhập!</div>
+                        <button id="btn-login" class="neon-btn">LOGIN</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="dashboard-screen" class="screen">
+                <div class="dashboard-header">
+                    <h1 class="glow-text">Mino Zerus</h1>
+                    <p>Multicolor Performance Panel</p>
+                    <button id="btn-logout">Logout</button>
+                </div>
+                
+                <div class="dashboard-content">
+                    <div class="card glass">
+                        <div class="card-info">
+                            <h3>✨ Nhẹ tâm</h3>
+                            <p>Giảm hoa rơi, mờ viền, bóng râm</p>
+                        </div>
+                        <label class="toggle">
+                            <input type="checkbox" id="toggle-nhetam">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="card glass">
+                        <div class="card-info">
+                            <h3>⚡ Buff màn 120hz</h3>
+                            <p>Tăng tốc độ phản hồi UI, giảm delay</p>
+                        </div>
+                        <label class="toggle">
+                            <input type="checkbox" id="toggle-120hz">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="card glass" id="card-optimize">
+                        <div class="card-info">
+                            <h3>🚀 Tối ưu máy</h3>
+                            <p>Phân tích & áp dụng smooth preset</p>
+                        </div>
+                        <button id="btn-optimize" class="action-btn">Bắt đầu</button>
+                    </div>
+
+                    <div class="card glass">
+                        <div class="card-info">
+                            <h3>💧 Làm mượt</h3>
+                            <p>Tắt blur/shadow nặng, giảm particle</p>
+                        </div>
+                        <label class="toggle">
+                            <input type="checkbox" id="toggle-lammuot">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="card glass perf-card">
+                        <div class="card-info">
+                            <h3>🔥 Performance Mode</h3>
+                            <p>Tắt toàn bộ hiệu ứng, tối đa mượt mà</p>
+                        </div>
+                        <label class="toggle">
+                            <input type="checkbox" id="toggle-perfmode">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <div id="optimize-modal" class="modal">
+                <div class="modal-content glass">
+                    <h3 class="glow-text">System Optimizing</h3>
+                    <div class="progress-bar"><div class="progress-fill"></div></div>
+                    <ul id="optimize-steps">
+                        <li id="step-1">Reducing visual load...</li>
+                        <li id="step-2">Simplifying layers...</li>
+                        <li id="step-3">Reducing particle density...</li>
+                        <li id="step-4">Applying smooth preset...</li>
+                    </ul>
+                    <div id="optimize-done" style="display:none; color: #0f0; margin-top: 15px;">✓ App Optimized</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
